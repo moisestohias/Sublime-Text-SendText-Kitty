@@ -1,0 +1,9 @@
+{
+    "program": "kitty",
+    "paths": {
+        "kitty": "/home/moises/.local/kitty.app/bin/kitty"
+    },
+    // optional: target a kitty tab by title, index, id, cwd, etc.
+    // see kitty remote-control `--match-tab` docs for match syntax
+    "kitty_match_tab": "title:MyKitty"
+}

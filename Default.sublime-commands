@@ -1,0 +1,6 @@
+[
+    {
+        "caption": "Send Selection to kitty",
+        "command": "send_selection"
+    }
+]
